@@ -87,6 +87,29 @@
     display: none !important;
 }
 
+
+/* -----------------------------------------
+   TASK QUERY CHECKBOX ALIGNMENT
+   ----------------------------------------- */
+
+/* Obsidianite offsets its decorative checkbox to the left, while Tasks adds
+   its own list indentation. Align both checkbox layers inside that indent. */
+.daily-note-v2 .plugin-tasks-query-result .task-list-item {
+    padding-left: 30px !important;
+    text-indent: 0 !important;
+}
+
+.daily-note-v2 .plugin-tasks-query-result .task-list-item::before {
+    left: 0 !important;
+}
+
+.daily-note-v2 .plugin-tasks-query-result .task-list-item-checkbox {
+    position: absolute !important;
+    top: 2px !important;
+    left: 0 !important;
+    margin: 0 !important;
+}
+
 @media (max-width: 650px) {
 
     .daily-note-v2 .simple-time-tracker-container {
