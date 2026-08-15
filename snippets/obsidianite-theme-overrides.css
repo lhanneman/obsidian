@@ -1,0 +1,84 @@
+/* =========================================
+   OBSIDIANITE THEME OVERRIDES
+   =========================================
+
+   Keep global color customizations here instead of editing Obsidianite's
+   theme.css. Commented declarations have no effect until enabled individually.
+*/
+
+
+/* -----------------------------------------
+   DARK MODE
+   ----------------------------------------- */
+
+.theme-dark {
+    /* Main surfaces */
+    --background-primary: #08111f;
+    --background-primary-alt: #07101c;
+    --background-secondary: #0d1a2b;
+    --background-secondary-alt: #091522;
+
+    /* Text */
+    /* --text-normal: #bebebe; */
+    /* --text-faint: #7aa2f7; */
+
+    /* Headings and links */
+    /* --text-title-h1: #0fb6d6; */
+    /* --text-title-h2: #cbdbe5; */
+    /* --text-title-h3: #cbdbe5; */
+    /* --text-a: #6bcafb; */
+    /* --text-a-hover: #6bcafb; */
+
+    /* Interactive accents and borders */
+    --interactive-accent: #4b94d8;
+    --interactive-accent-hover: #67c1ff;
+    /* --background-modifier-border: rgba(14, 210, 247, 0.05); */
+
+    /* Replace Obsidianite's pink accents with blues. */
+    --text-sub-accent: #4b94d8;
+    --text-dim: #67c1ff;
+    --bg-sub-accent-55: rgba(75, 148, 216, 0.55);
+    --bg-accent-55: rgba(103, 193, 255, 0.55);
+    --bg-accent-25: rgba(103, 193, 255, 0.25);
+    --text-highlight-bg: rgba(75, 148, 216, 0.25);
+}
+
+/* Bright navigation details against the deep navy surfaces. */
+.theme-dark .tree-item-icon.collapse-icon,
+.theme-dark .nav-folder-collapse-indicator,
+.theme-dark .view-header-breadcrumb-separator {
+    color: #67c1ff !important;
+}
+
+/* Keep tags such as #FinanceScope upright. */
+a.tag,
+.tag {
+    font-style: normal !important;
+}
+
+
+/* -----------------------------------------
+   LIGHT MODE
+   ----------------------------------------- */
+
+.theme-light {
+    /* Main surfaces */
+    /* --background-primary: #fbfbfb; */
+    /* --background-primary-alt: #fbfbfb; */
+    /* --background-secondary: #fbfbfb; */
+
+    /* Text */
+    /* --text-normal: #333333; */
+    /* --text-faint: #b2b2b2; */
+
+    /* Headings and links */
+    /* --text-title-h1: #333333; */
+    /* --text-title-h2: #333333; */
+    /* --text-title-h3: #333333; */
+    /* --text-a: #db4d52; */
+    /* --text-a-hover: #db4d52; */
+
+    /* Interactive accents and borders */
+    /* --interactive-accent: #92a1a1; */
+    /* --background-modifier-border: rgba(146, 161, 161, 0.48); */
+}

@@ -1,0 +1,96 @@
+/* =========================================
+   DAILY NOTE 2
+   ========================================= */
+
+/* Keep the scoping property without displaying a Properties panel. */
+.daily-note-v2 .metadata-container {
+    display: none !important;
+}
+
+/* Keep Live Preview edit controls without the rendered-block hover ring. */
+.markdown-source-view.mod-cm6.daily-note-v2 .cm-embed-block:hover {
+    border-color: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+
+/* -----------------------------------------
+   COMPACT TIME TRACKER
+   ----------------------------------------- */
+
+.daily-note-v2 .simple-time-tracker-container {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) !important;
+    grid-template-areas: "button timer" !important;
+    align-items: center !important;
+    column-gap: 10px !important;
+    row-gap: 6px !important;
+    overflow: visible !important;
+    /* Extra right clearance is reserved for Live Preview's </> button. */
+    padding: 10px 52px 10px 10px !important;
+    margin: 0 0 8px !important;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.daily-note-v2 .simple-time-tracker-btn {
+    grid-area: button;
+    width: 34px !important;
+    height: 34px !important;
+    padding: 4px !important;
+    margin: 0 !important;
+}
+
+.daily-note-v2 .simple-time-tracker-txt {
+    display: none !important;
+}
+
+.daily-note-v2 .simple-time-tracker-timers {
+    grid-area: timer;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.daily-note-v2 .simple-time-tracker-timer {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.daily-note-v2 .simple-time-tracker-timer[hidden] {
+    display: none !important;
+}
+
+.daily-note-v2 .simple-time-tracker-timer-time {
+    font-size: 1.2em !important;
+    line-height: 1.1 !important;
+}
+
+.daily-note-v2 .simple-time-tracker-table,
+.daily-note-v2 .simple-time-tracker-bottom {
+    grid-column: 1 / -1;
+}
+
+.daily-note-v2 .simple-time-tracker-table {
+    margin-top: 6px !important;
+}
+
+/* Segment names are unused in this workflow; keep the data but hide its
+   history-table column. */
+.daily-note-v2 .simple-time-tracker-table th:first-child,
+.daily-note-v2 .simple-time-tracker-table td:first-child {
+    display: none !important;
+}
+
+@media (max-width: 650px) {
+
+    .daily-note-v2 .simple-time-tracker-container {
+        grid-template-columns: auto minmax(0, 1fr) !important;
+        grid-template-areas: "button timer" !important;
+    }
+}
