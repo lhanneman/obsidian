@@ -23,12 +23,13 @@ is recurring
 due before tomorrow
 hide recurrence rule
 hide on completion
+hide created date
 hide due date
 hide backlinks
 hide edit button
 hide postpone button
+hide task count
 ```
-
 - [ ] 
 
 ## Other

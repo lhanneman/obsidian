@@ -80,6 +80,11 @@
     margin-top: 6px !important;
 }
 
+/* Export controls are not needed in the daily workflow. */
+.daily-note-v2 .simple-time-tracker-bottom {
+    display: none !important;
+}
+
 /* Segment names are unused in this workflow; keep the data but hide its
    history-table column. */
 .daily-note-v2 .simple-time-tracker-table th:first-child,
@@ -92,22 +97,62 @@
    TASK QUERY CHECKBOX ALIGNMENT
    ----------------------------------------- */
 
-/* Obsidianite offsets its decorative checkbox to the left, while Tasks adds
-   its own list indentation. Align both checkbox layers inside that indent. */
+/* Tasks renders each result as an input followed by a text span. Lay those
+   children out directly instead of combining Tasks' indentation with
+   Obsidianite's absolute-positioned Reading View checkbox. */
+.daily-note-v2 ul.plugin-tasks-query-result {
+    padding-inline-start: 14px !important;
+    position: relative !important;
+    left: -36px !important;
+    width: calc(100% + 36px) !important;
+}
+
+.daily-note-v2 ul.plugin-tasks-query-result > li.task-list-item {
+    display: flex !important;
+    align-items: flex-start !important;
+    padding-left: 0 !important;
+    text-indent: 0 !important;
+    transform: none !important;
+    width: auto !important;
+}
+
 .daily-note-v2 .plugin-tasks-query-result .task-list-item {
-    padding-left: 30px !important;
     text-indent: 0 !important;
 }
 
-.daily-note-v2 .plugin-tasks-query-result .task-list-item::before {
-    left: 0 !important;
+.daily-note-v2 .plugin-tasks-query-result .task-list-item::before,
+.daily-note-v2 .plugin-tasks-query-result .task-list-item::after {
+    display: none !important;
 }
 
 .daily-note-v2 .plugin-tasks-query-result .task-list-item-checkbox {
-    position: absolute !important;
+    position: static !important;
+    flex: 0 0 var(--checkbox-size) !important;
     top: 2px !important;
-    left: 0 !important;
-    margin: 0 !important;
+    width: var(--checkbox-size) !important;
+    height: var(--checkbox-size) !important;
+    margin: 2px 8px 0 0 !important;
+    opacity: 1 !important;
+}
+
+.daily-note-v2 ul.plugin-tasks-query-result > li.task-list-item > .tasks-list-text {
+    flex: 0 1 auto !important;
+}
+
+/* Keep recurring query output visually continuous with the editable Today
+   checklist. These selectors also update already-created v2 daily notes. */
+.daily-note-v2 .plugin-tasks-query-result .task-count,
+.daily-note-v2 .plugin-tasks-query-result .tasks-count,
+.daily-note-v2 ul.plugin-tasks-query-result + .task-count,
+.daily-note-v2 .task-count,
+.daily-note-v2 .plugin-tasks-query-result .task-created {
+    display: none !important;
+}
+
+.daily-note-v2 .plugin-tasks-query-result,
+.daily-note-v2 .plugin-tasks-query-result > ul.contains-task-list {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
 }
 
 @media (max-width: 650px) {
